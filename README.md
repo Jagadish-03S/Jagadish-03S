@@ -1,111 +1,115 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:F59E0B&height=210&section=header&text=JAGADISH%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=BUILDING%20IDEAS%20INTO%20REALITY&descAlignY=58&descSize=15&animation=fadeIn" width="100%" alt="Jagadish S profile banner"/>
+<a href="https://jagadish-03s.github.io/jaggu-web/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,35:101B3D,70:243B73,100:00D4FF&text=JAGADISH%20S&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20ONE%20COMMIT%20AT%20A%20TIME&descAlignY=58&descSize=13&animation=fadeIn&stroke=00D4FF&strokeWidth=1" width="100%" alt="Jagadish animated profile banner"/>
+</a>
 
-<a href="https://jagadish-03s.github.io/jaggu-web/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/Jagadish-03S"><img src="https://img.shields.io/badge/GITHUB-Follow%20my%20journey-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/jagadish-s-05070a36a/"><img src="https://img.shields.io/badge/LINKEDIN-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=850&color=55D6FF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Full-Stack+Developer+%7C+Problem+Solver;Exploring+AI%2C+IoT+%26+Creative+Technology;Turning+Ideas+Into+Real+Projects" alt="Animated typing introduction"/>
 
-<img src="https://komarev.com/ghpvc/?username=Jagadish-03S&label=PROFILE%20VIEWS&color=F59E0B&style=flat-square" alt="Profile views"/>
+<br/>
+
+<a href="https://github.com/Jagadish-03S">
+  <img src="https://komarev.com/ghpvc/?username=Jagadish-03S&label=PROFILE%20VISITORS&color=00d4ff&style=for-the-badge" alt="Profile visitors"/>
+</a>
+<a href="https://github.com/Jagadish-03S?tab=followers">
+  <img src="https://img.shields.io/github/followers/Jagadish-03S?style=for-the-badge&logo=github&label=FOLLOWERS&color=182848" alt="GitHub followers"/>
+</a>
+<a href="https://jagadish-03s.github.io/jaggu-web/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=07111f" alt="Portfolio"/>
+</a>
 
 </div>
 
 ---
 
-## `whoami` — Hey, I'm Jagadish 👋
+<div align="center">
 
-<img align="right" src="https://github.com/Jagadish-03S.png" width="155" alt="Jagadish GitHub avatar"/>
+## `> HELLO, WORLD!_`
 
-🎓 **Computer Science & Engineering student** at Jain Institute of Technology, Davanagere.
+### I'm Jagadish — a developer who loves turning ambitious ideas into working experiences.
 
-💻 Developer interested in building useful web applications, AI-powered tools, and connected IoT systems.
+I build across the web, explore intelligent systems, and experiment with hardware-connected solutions.  
+I enjoy learning by building, breaking, improving, and building again.
 
-🚀 I learn by building — from college platforms and interactive websites to smart agriculture and automation projects.
+</div>
 
-🧩 Interested in full-stack development, problem solving, databases, AI, and emerging technologies.
-
-🌱 Currently strengthening my development skills and exploring new ways to turn ideas into working products.
-
-<br clear="right"/>
-
-> **My approach:** Learn continuously. Build thoughtfully. Improve every day.
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Developer coding animation"/>
+</div>
 
 ---
 
-## ⚡ Developer Dashboard
-
-<div align="center">
+## ◈ THE DEVELOPER INTERFACE
 
 <table>
 <tr>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/FOCUS-Full--Stack%20Development-2563EB?style=for-the-badge" alt="Focus"/><br/>
-Building end-to-end web applications
+<td width="50%" valign="top">
+
+### `01 / PROFILE`
+- 🎓 Computer Science Engineering
+- 💻 Full-stack development
+- 🧠 Exploring AI-powered applications
+- ⚡ Interested in IoT and embedded systems
+- 🌱 Always learning something new
+
 </td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/EXPLORING-AI%20%26%20Automation-7C3AED?style=for-the-badge" alt="Exploring"/><br/>
-Experimenting with intelligent tools
-</td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/ALSO%20BUILDING-IoT%20%26%20Embedded-F59E0B?style=for-the-badge" alt="Also building"/><br/>
-Connecting software with hardware
+<td width="50%" valign="top">
+
+### `02 / CURRENT MODE`
+```text
+STATUS      : BUILDING
+MINDSET     : KEEP LEARNING
+FOCUS       : CREATE + EXPERIMENT
+MISSION     : SOLVE REAL PROBLEMS
+COFFEE      : OPTIONAL
+CURIOSITY   : UNLIMITED
+```
+
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
 
-## 🧰 Tech Stack
+## ◈ TECH STACK // MY TOOLKIT
 
 <div align="center">
 
-**Languages**
+### Languages
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php&theme=dark" alt="Programming languages"/>
 
-<img src="https://skillicons.dev/icons?i=c,python,java,js,ts,php&theme=dark" alt="C, Python, Java, JavaScript, TypeScript and PHP"/>
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,bootstrap&theme=dark" alt="Frontend and backend tools"/>
 
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,express&theme=dark" alt="HTML, CSS, Node.js and Express"/>
-
-**Databases, Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,docker,vercel,netlify&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Docker, Vercel and Netlify"/>
-
-**AI, IoT & Embedded**
-
-<img src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio"/>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge" alt="ESP32"/>
-<img src="https://img.shields.io/badge/LoRa-SX1278-0F766E?style=for-the-badge" alt="SX1278 LoRa"/>
-<img src="https://img.shields.io/badge/Embedded-C%20%2F%20C%2B%2B-334155?style=for-the-badge" alt="Embedded C and C++"/>
+### Database, Tools & Platforms
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vscode,linux,docker,vercel,netlify&theme=dark" alt="Databases and developer tools"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Builds
+## ◈ FEATURED BUILDS // SELECTED PROJECTS
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=900&color=8BE9FD&center=true&vCenter=true&width=600&lines=Ideas+are+easy.+Building+is+the+adventure.;A+few+things+I+have+been+working+on..." alt="Animated projects subtitle"/>
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🏫 CampusHub
-**College Management System**
+A college management platform concept bringing academic and campus workflows together.
 
-A centralised platform for student records, attendance, timetables, and faculty workflows.
-
-`HTML` `CSS` `JavaScript` `PHP` `MySQL`
+**Focus:** Student records · Attendance · Results · Fees
 
 </td>
 <td width="50%" valign="top">
 
-### 🌾 AgriMitra AI
-**Smart Agriculture Assistant**
+### 🌱 AgriMitra AI
+An agriculture-focused platform concept designed to connect farmers with useful digital guidance.
 
-An AI-powered agriculture assistant for crop guidance, disease insights, and smarter farming decisions.
-
-`JavaScript` `Node.js` `Google AI Studio`
+**Focus:** AI assistance · Crop insights · Market support
 
 </td>
 </tr>
@@ -113,49 +117,35 @@ An AI-powered agriculture assistant for crop guidance, disease insights, and sma
 <td width="50%" valign="top">
 
 ### 📡 LoRa Smart Irrigation
-**IoT & Embedded Systems**
+An ESP32 and LoRa-based irrigation monitoring and control project with an OLED interface.
 
-ESP32 and SX1278-based wireless irrigation monitoring and pump control with OLED status feedback.
-
-`ESP32` `LoRa` `RadioLib` `Embedded C/C++`
+**Focus:** IoT · Wireless communication · Automation
 
 </td>
 <td width="50%" valign="top">
 
-### 🏗️ Seenanaik Construction Manager
-**Construction Management**
+### 🏙️ VirtualCampus 3D
+A 3D virtual campus experience inspired by a real college environment.
 
-A web application for tracking construction progress, materials, resources, and client updates.
-
-`HTML` `CSS` `JavaScript` `PHP` `MySQL`
-
-<a href="https://seenanaik.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Jagadish-03S/Seenanaik">Repository ↗</a>
+**Focus:** 3D web experience · Interaction · Campus exploration
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 VirtualCampus-3D
-**Interactive 3D Experience**
+### 🏗️ Seenanaik Construction Manager
+A project concept for organizing construction work and payment tracking.
 
-A browser-based virtual campus exploration experience.
-
-`JavaScript` `HTML` `CSS`
-
-<a href="https://github.com/Jagadish-03S/VirtualCampus-3D">Repository ↗</a>
+**Focus:** Project workflow · Records · Payments
 
 </td>
 <td width="50%" valign="top">
 
 ### 🖐️ GestureOS
-**Gesture-Based Desktop Control**
+An experimental idea exploring gesture-driven computer interaction.
 
-A Python and computer-vision project exploring hand-gesture-based operating system interaction.
-
-`Python` `Computer Vision`
-
-<a href="https://github.com/Jagadish-03S/GestureOS">Repository ↗</a>
+**Focus:** Human-computer interaction · Gestures · Automation
 
 </td>
 </tr>
@@ -163,135 +153,123 @@ A Python and computer-vision project exploring hand-gesture-based operating syst
 <td width="50%" valign="top">
 
 ### 🤖 Jaggu AI
-**Personal AI Assistant**
+A personal Windows desktop assistant concept for voice and text interaction.
 
-A Python-based assistant and automation project.
-
-`Python` `AI`
-
-<a href="https://github.com/Jagadish-03S/Jaggu_AI">Repository ↗</a>
+**Focus:** Desktop assistant · Automation · AI
 
 </td>
 <td width="50%" valign="top">
 
-### 🎧 BeatFlow
-**Music Player**
+### 🎵 BeatFlow
+A Python music-player project inspired by modern streaming interfaces.
 
-An interactive music player with custom playback controls and a modern interface.
-
-`HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/Jagadish-03S/BeatFlow">Repository ↗</a>
+**Focus:** Python · UI · Music experience
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+<a href="https://github.com/Jagadish-03S?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-SEE_MY_GITHUB-00D4FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+</div>
+
+---
+
+## ◈ GITHUB ACTIVITY // LIVE SIGNAL
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=55D6FF&icon_color=8BE9FD&text_color=E6F1FF&ring_color=00D4FF" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=55D6FF&text_color=E6F1FF" alt="Most used languages"/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jagadish-03S&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=FFB86C&currStreakLabel=55D6FF" alt="GitHub contribution streak"/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadish-03S&bg_color=050816&color=8BE9FD&line=00D4FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
+
+</div>
+
+---
+
+## ◈ MILESTONES // BEYOND THE CODE
+
+<div align="center">
+
+| Experience | Highlight |
+|:--|:--|
+| Buildathon 2.0 — CIT Gubbi | Reached the top 8 final-presentation stage among 178 teams |
+| Bengaluru Tech Summit 2026 | Technology event participation |
+| Scaler Yugaantar 2026 | Final-round participation |
+| AVISHKAAR 2026 — JNNCE | Innovation event participation |
+
+</div>
+
+---
+
+## ◈ RESEARCH & EXPERIMENTS
+
 <details>
-<summary><b>🗂️ Explore more projects</b></summary>
+<summary><b>📡 LoRa-Based Smart Irrigation Control and Monitoring System</b> — expand</summary>
 <br/>
 
-| Project | What it does |
-|---|---|
-| Landslide Sentinel AI | AI-assisted landslide risk monitoring and early-warning concept |
-| ScholarSetu | Scholarship discovery and eligibility matching |
-| My Family | Personal family website and memories |
-| PlacementRoute | Placement preparation roadmap and tracker |
-| Placement Quiz | Technical and aptitude practice |
-| JANASHAKTI | Civic engagement platform |
-| JANASATHI | Public-service assistance platform |
-| AgriConnect AI | Agricultural and market assistance concept |
-| Student Support System | Identifying students who may need academic support |
-| JISHA AI Assistant | Personal productivity assistant |
-| EscapeArrow | Interactive browser game |
-| ScribePulse | Distraction-free writing and notes |
-| PixelSoul | Creative digital gallery |
-| FastBite | Food ordering interface |
-| Smart Campus | Smart campus concept |
-| Hospital Management System | Patient and appointment management |
-| SPM Examination Portal | Online examination platform |
-| JeevanSetu | Community support platform |
-| RM & IPR MCQ Test Game | Interactive subject quiz |
-| Web Technology Lab | Web technology experiments |
-| A Little Surprise | Interactive web experience |
-| RealityCheck-AI | AI-powered verification project |
-| DocuMind | Document understanding assistant |
-| Jaggu-WebSuite | Collection of web utilities |
+An IoT project exploring remote irrigation control and monitoring using an ESP32, SX1278 LoRa module, and OLED display.
 
-See the complete collection on my **[portfolio](https://jagadish-03s.github.io/jaggu-web/)** and **[GitHub repositories](https://github.com/Jagadish-03S?tab=repositories)**.
+**Core components**
+- ESP32 microcontroller
+- SX1278 / RA-02 LoRa communication
+- SSD1306 128×64 OLED display
+- Wireless control and status display
+
+</details>
+
+<details>
+<summary><b>🚀 More ideas, prototypes and experiments</b> — expand</summary>
+<br/>
+
+I also explore projects around personal productivity, web experiences, campus utilities, construction workflows, music interfaces, and gesture-based interaction.
+
+See the latest work in my [GitHub repositories](https://github.com/Jagadish-03S?tab=repositories).
 
 </details>
 
 ---
 
-## 🏆 Hackathons & Events
-
-- **Buildathon 2.0 — CIT Gubbi (2026):** Top 8 finalist among 178 teams with a student-support solution.
-- **Bengaluru Tech Summit 2026:** Business Visitor — AI & Beyond.
-- **Yugaantar 2026 — Scaler School of Technology:** DevForge final round.
-- **AVISHKAAR 2026 — JNNCE Shivamogga:** 24-hour hackathon participation.
-- **CODE RUSH — IGNITRON 2K26:** AI in Healthcare hackathon.
-- **STARTATHON — IGNITRON 2K26:** Startup ideation and pitching.
-- **ENGINEER'S EYE — IGNITRON 2K26:** Engineering event.
-
----
-
-## 📡 Research & Innovation
-
-**LoRa-Based Smart Irrigation Control and Monitoring System Using ESP32 and SX1278**
-
-An IoT project exploring long-range wireless communication for irrigation monitoring and water-pump control. The system uses an ESP32, SX1278 LoRa module, and an SSD1306 OLED display.
-
----
-
-## 📈 GitHub Analytics
+## ◈ WHAT'S NEXT?
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=F59E0B&icon_color=F59E0B" alt="GitHub statistics"/>
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=donut&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=F59E0B" alt="Most used languages"/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jagadish-03S&theme=tokyonight&hide_border=true&background=0B1020&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" alt="GitHub contribution streak"/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadish-03S&bg_color=0B1020&color=CBD5E1&line=F59E0B&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=FFB86C&center=true&vCenter=true&width=650&lines=Build+projects+that+matter.;Learn+deeply%2C+ship+consistently.;Make+technology+feel+magical." alt="Animated goals"/>
 
 </div>
 
----
-
-## 🏅 Contribution Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Jagadish-03S&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4" width="95%" alt="GitHub profile trophies"/>
-</div>
+- Build useful products with clean, thoughtful user experiences.
+- Strengthen problem-solving and software engineering fundamentals.
+- Explore the intersection of AI, web development, and IoT.
+- Collaborate, participate, and learn through real-world projects.
 
 ---
 
-## 🎯 What I'm Working Towards
-
-- Creating useful full-stack applications with clean user experiences.
-- Improving problem-solving and Data Structures & Algorithms.
-- Exploring AI-assisted development and desktop automation.
-- Learning more about backend systems, databases, and system design.
-- Building practical projects that connect software, people, and technology.
-
----
-
-## 🤝 Let's Connect
+## ◈ CONNECT // LET'S BUILD SOMETHING
 
 <div align="center">
 
-<a href="https://jagadish-03s.github.io/jaggu-web/"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio"/></a>
-<a href="https://github.com/Jagadish-03S"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/jagadish-s-05070a36a/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://jagadish-03s.github.io/jaggu-web/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/jagadish-s-05070a36a/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Jagadish-03S">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 <br/><br/>
 
-**Thanks for visiting my profile. Feel free to explore my repositories and connect!**
+### `Thanks for stopping by. Keep creating. ✨`
 
-### `Learn • Build • Innovate • Repeat`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:172554,100:0B1020&height=110&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:00D4FF,45:243B73,100:050816" width="100%" alt="Animated footer"/>
 
 </div>
