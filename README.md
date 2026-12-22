@@ -1,23 +1,21 @@
  <div align="center">
 
 <a href="https://jagadish-03s.github.io/jaggu-web/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,50:142850,100:00D4FF&text=JAGADISH%20S&fontColor=FFFFFF&fontSize=60&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Jagadish S"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,50:142850,100:00D4FF&text=JAGADISH%20S&fontColor=FFFFFF&fontSize=58&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=13&animation=fadeIn" width="100%" alt="Jagadish S"/>
 </a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Full+Stack+Developer;Building+Ideas+Into+Reality;Exploring+AI+%7C+IoT+%7C+Web+Technologies" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Full+Stack+Developer;Building+Ideas+Into+Reality;Exploring+AI+%7C+IoT+%7C+Web+Technologies" alt="Developer introduction"/>
 
 <br/>
 
 <a href="https://github.com/Jagadish-03S">
 <img src="https://komarev.com/ghpvc/?username=Jagadish-03S&style=flat-square&color=00D4FF&label=PROFILE+VIEWS"/>
 </a>
-&nbsp;
 <a href="https://github.com/Jagadish-03S?tab=followers">
 <img src="https://img.shields.io/github/followers/Jagadish-03S?style=flat-square&color=182848&labelColor=050816&logo=github"/>
 </a>
-&nbsp;
 <a href="https://jagadish-03s.github.io/jaggu-web/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=flat-square&logo=googlechrome&logoColor=white"/>
 </a>
@@ -37,37 +35,63 @@ I enjoy transforming ideas into practical applications and exploring technologie
 - 🤖 Exploring Artificial Intelligence
 - 🌐 Building modern web applications
 - 📡 Interested in IoT and Embedded Systems
-- 🚀 Always learning, experimenting and building.
-
-<br/>
+- 🚀 Always learning, experimenting and building
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Developer coding"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Developer coding"/>
 </div>
 
 ---
 
 ## Technical Skills
 
-<div align="center">
+### Programming Languages
 
-**Programming Languages**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c" height="40" alt="C"/> C &nbsp;
+<img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++"/> C++ &nbsp;
+<img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/> Python &nbsp;
+<img src="https://skillicons.dev/icons?i=java" height="40" alt="Java"/> Java &nbsp;
+<img src="https://skillicons.dev/icons?i=javascript" height="40" alt="JavaScript"/> JavaScript &nbsp;
+<img src="https://skillicons.dev/icons?i=typescript" height="40" alt="TypeScript"/> TypeScript &nbsp;
+<img src="https://skillicons.dev/icons?i=php" height="40" alt="PHP"/> PHP
+</p>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,php&theme=dark" />
+### Frontend Development
 
-**Frontend Development**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML"/> HTML &nbsp;
+<img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS"/> CSS &nbsp;
+<img src="https://skillicons.dev/icons?i=react" height="40" alt="React"/> React &nbsp;
+<img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="Bootstrap"/> Bootstrap
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark" />
+### Backend Development
 
-**Backend & Database**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js"/> Node.js &nbsp;
+<img src="https://skillicons.dev/icons?i=express" height="40" alt="Express.js"/> Express.js
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,supabase&theme=dark" />
+### Databases
 
-**Tools & Platforms**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL"/> MySQL &nbsp;
+<img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL"/> PostgreSQL &nbsp;
+<img src="https://skillicons.dev/icons?i=supabase" height="40" alt="Supabase"/> Supabase
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,vercel,netlify&theme=dark" />
+### Tools & Platforms
 
-</div>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git" height="40" alt="Git"/> Git &nbsp;
+<img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/> GitHub &nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code"/> VS Code &nbsp;
+<img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux"/> Linux &nbsp;
+<img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker"/> Docker &nbsp;
+<img src="https://skillicons.dev/icons?i=vercel" height="40" alt="Vercel"/> Vercel &nbsp;
+<img src="https://skillicons.dev/icons?i=netlify" height="40" alt="Netlify"/> Netlify
+</p>
 
 ---
 
@@ -79,16 +103,16 @@ I enjoy transforming ideas into practical applications and exploring technologie
 
 ### 🏫 CampusHub
 
-A college management platform designed to simplify academic and administrative operations.
+College management platform designed to simplify academic and administrative operations.
 
-**Technologies:** Node.js, Express, MySQL
+**Technologies:** Node.js, Express.js, MySQL
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌱 AgriMitra AI
 
-An AI-powered agriculture platform supporting farmers with digital guidance and agricultural insights.
+Agriculture-focused platform providing farmers with digital guidance and useful insights.
 
 **Focus:** AI, Agriculture, Smart Technology
 
@@ -99,7 +123,7 @@ An AI-powered agriculture platform supporting farmers with digital guidance and 
 
 ### 📡 LoRa Smart Irrigation
 
-An IoT-based irrigation monitoring and control system using ESP32 and LoRa communication.
+IoT-based irrigation monitoring and control system using ESP32 and LoRa communication.
 
 **Technologies:** ESP32, SX1278, OLED
 
@@ -108,7 +132,7 @@ An IoT-based irrigation monitoring and control system using ESP32 and LoRa commu
 
 ### 🏙️ VirtualCampus 3D
 
-An interactive 3D virtual campus experience inspired by a real-world college environment.
+Interactive 3D virtual campus experience inspired by a real-world college environment.
 
 **Focus:** 3D Web, Interactive Design
 
@@ -119,7 +143,7 @@ An interactive 3D virtual campus experience inspired by a real-world college env
 
 ### 🏗️ Seenanaik Construction Manager
 
-A construction management concept for tracking projects, work progress and payments.
+Construction management concept for tracking projects, work progress and payments.
 
 **Focus:** Management, Web Development
 
@@ -128,9 +152,9 @@ A construction management concept for tracking projects, work progress and payme
 
 ### 🤖 Jaggu AI
 
-An experimental personal Windows desktop AI assistant with voice and text interaction.
+Personal Windows desktop assistant concept with voice and text interaction.
 
-**Focus:** AI, Python, Desktop Automation
+**Focus:** AI, Desktop Automation
 
 </td>
 </tr>
@@ -139,16 +163,16 @@ An experimental personal Windows desktop AI assistant with voice and text intera
 
 ### 🖐️ GestureOS
 
-An experimental gesture-based computer interaction concept.
+Experimental gesture-based computer interaction concept.
 
-**Focus:** Computer Vision, Human-Computer Interaction
+**Focus:** Human-Computer Interaction
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎵 BeatFlow
 
-A Python-based music player concept with a modern streaming-inspired interface.
+Python music-player concept with a modern streaming-inspired interface.
 
 **Focus:** Python, UI Development
 
@@ -157,11 +181,9 @@ A Python-based music player concept with a modern streaming-inspired interface.
 </table>
 
 <div align="center">
-
 <a href="https://github.com/Jagadish-03S?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 </div>
 
 ---
@@ -170,17 +192,17 @@ A Python-based music player concept with a modern streaming-inspired interface.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jagadish-03S&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF" alt="Top languages"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadish-03S&bg_color=050816&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true"/>
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jagadish-03S&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub streak"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jagadish-03S&bg_color=050816&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
 
 </div>
 
@@ -189,8 +211,8 @@ A Python-based music player concept with a modern streaming-inspired interface.
 ## Achievements & Experiences
 
 | Event | Achievement |
-|:--|:--|
-| Buildathon 2.0 – CIT Gubbi | Top 8 finalist stage among 178 teams |
+|---|---|
+| Buildathon 2.0 – CIT Gubbi | Top 8 final-presentation stage among 178 teams |
 | Bengaluru Tech Summit 2026 | Technology event participation |
 | Scaler Yugaantar 2026 | Final-round participation |
 | AVISHKAAR 2026 – JNNCE | Innovation event participation |
@@ -202,7 +224,7 @@ A Python-based music player concept with a modern streaming-inspired interface.
 <details>
 <summary><b>📡 LoRa-Based Smart Irrigation Control and Monitoring System</b></summary>
 
-An IoT-based project exploring wireless irrigation monitoring and control using ESP32 and LoRa communication.
+An IoT project exploring wireless irrigation monitoring and control using ESP32 and LoRa communication.
 
 **Hardware components**
 
@@ -216,30 +238,17 @@ An IoT-based project exploring wireless irrigation monitoring and control using 
 
 </details>
 
-<details>
-<summary><b>🚀 Future Experiments</b></summary>
-
-Exploring new possibilities in:
-
-- Artificial Intelligence
-- Intelligent desktop applications
-- Gesture-based interfaces
-- Smart IoT systems
-- Advanced web applications
-
-</details>
-
 ---
 
 ## Currently Exploring
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Learning+Something+New+Every+Day.;Building+Projects+That+Matter.;Exploring+The+Future+Of+Technology.;Code.+Create.+Innovate." alt="Currently exploring"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Learning+Something+New+Every+Day.;Building+Projects+That+Matter.;Exploring+The+Future+Of+Technology.;Code.+Create.+Innovate." alt="Currently exploring"/>
 
 </div>
 
-- Advanced full-stack development
+- Advanced Full-Stack Development
 - AI-powered applications
 - Software engineering fundamentals
 - Innovative real-world projects
@@ -251,20 +260,19 @@ Exploring new possibilities in:
 <div align="center">
 
 <a href="https://jagadish-03s.github.io/jaggu-web/">
-<img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/jagadish-s-05070a36a/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/Jagadish-03S">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Building today. Innovating tomorrow.
+**Building today. Innovating tomorrow.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:00D4FF,50:142850,100:050816" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:00D4FF,50:142850,100:050816" width="100%" alt="Footer"/>
 
 </div>
-
